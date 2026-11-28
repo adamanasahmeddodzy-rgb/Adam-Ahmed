@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <script>
+      (function() {
+        const originalFetch = window.fetch;
+        try {
+          Object.defineProperty(window, 'fetch', {
+            writable: true,
+            configurable: true,
+            value: function (...args) {
+              return originalFetch.apply(this, args);
+            }
+          });
+        } catch (e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ملف التحقيق — مسرح الجريمة</title>
+    <meta name="description" content="لعبة تحقيق بوليسية تفاعلية تضعك في قلب مسرح الجريمة لفحص الأدلة واستجواب المشتبه فيهم وكشف الجاني الحقيقي." />
+    <meta property="og:title" content="ملف التحقيق — مسرح الجريمة" />
+    <meta property="og:description" content="لعبة تحقيق بوليسية تفاعلية تضعك في قلب مسرح الجريمة لفحص الأدلة واستجواب المشتبه فيهم وكشف الجاني الحقيقي." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0E1116] text-[#F3EFE6] antialiased selection:bg-[#D99B26]/30 selection:text-[#F3EFE6]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

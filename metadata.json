@@ -1,0 +1,6 @@
+{
+  "name": "ملف التحقيق — مسرح الجريمة",
+  "description": "لعبة تحقيق بوليسية تفاعلية تضعك في قلب مسرح الجريمة لفحص الأدلة واستجواب المشتبه فيهم وكشف الجاني الحقيقي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
